@@ -1,0 +1,8 @@
+Campaigns analyzed: 24.
+Leads analyzed: 3,000; converted leads: 538.
+Overall lead conversion rate: 17.93%.
+Total campaign cost: 443,727.72; attributed customer revenue: 3,623,732.26.
+Overall ROAS: 8.17x.
+Highest-ROAS campaign in this sample: Campaign 09 (39.22x).
+Channel contributing the most attributed revenue: Social Media.
+Compare channel-level conversion and CPL before reallocating budget; high lead volume alone does not guarantee profitable customers.
